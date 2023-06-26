@@ -9,8 +9,18 @@
 
 https://playwright.dev/docs/intro
 
+**Command to Install Playwright:**
+
+npx playwright install
+
 **Command To Run a particular Test:**
 
-npx playwright test --headed  tests/login.test.ts
+npx playwright test
+
+**Command To record and generate Code:**
+
+npx playwright codegen
+
+
 
 
