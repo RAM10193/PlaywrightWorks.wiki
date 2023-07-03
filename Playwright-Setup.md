@@ -21,6 +21,9 @@ npx playwright test
 
 npx playwright codegen
 
+**All Command Lines:**
+
+https://playwright.dev/docs/test-cli
 
 
 
