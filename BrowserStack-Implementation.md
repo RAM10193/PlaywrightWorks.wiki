@@ -1,7 +1,18 @@
 Browserstack Setup:
 
-https://automate.browserstack.com/dashboard/v2/quick-start/setup-browserstack-sdk
+**Commands:**
+* npm i browserstack-local
 
-Browserstack sample Project:
+* npm i browserstack-node-sdk
+
+**Model Project for integration of BrowserStack & Playwright:**
+
+https://github.com/browserstack/node-js-playwright-browserstack/tree/main
+
+**BrowserStack Documentation:**
 
 https://www.browserstack.com/docs/automate/playwright/getting-started/nodejs
+
+**To check the Build videos after execution:**
+
+https://automate.browserstack.com/dashboard/
