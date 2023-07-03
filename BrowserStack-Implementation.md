@@ -2,6 +2,6 @@ Browserstack Setup:
 
 https://automate.browserstack.com/dashboard/v2/quick-start/setup-browserstack-sdk
 
-Browserstack LocalSetup:
+Browserstack sample Project:
 
-https://www.browserstack.com/docs/app-live/local-testing#Chrome_and_Firefox
+https://www.browserstack.com/docs/automate/playwright/getting-started/nodejs
