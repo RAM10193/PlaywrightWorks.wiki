@@ -19,3 +19,9 @@
 **Percy Dashboard:**
 
 https://percy.io/
+
+**Percy Documentation:**
+
+1. https://docs.percy.io/docs/cli-config
+
+2. https://docs.percy.io/docs/playwright-tutorial
